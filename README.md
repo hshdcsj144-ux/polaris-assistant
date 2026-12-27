@@ -1,2 +1,22 @@
-# polaris-assistant
-Polaris Assistant - free BTC/ETH technical analysis terminal: EMA, MACD, RSI, trend structure and Chan theory indicators explained.
+# Polaris Assistant
+
+完全免费的 BTC/ETH 技术分析终端：https://northstar-site.hshdcsj144.workers.dev/
+Telegram 频道（每日五栏目）：https://t.me/polarisassistant
+
+## 这是什么
+Polaris Assistant 是一个在浏览器里直接打开的比特币（BTC）、以太坊（ETH）实时 K 线技术分析终端，无需安装、看图无需注册，完全免费。
+
+## 功能
+- 实时 K 线与多周期切换
+- EMA、MACD、RSI 等常用指标
+- 趋势结构与缠论（分型/笔/线段/中枢）标记
+- 回测与 Bar Replay 复盘
+- 每日技术栏目：行情观察 / 知识学院 / 策略研究 / 深度观察 / 产品展示（见 Telegram 频道）
+
+## 指标说明（学习用）
+- EMA12/EMA50 交叉：短期与中期趋势方向的常用观察点，交叉本身不是买卖保证，需结合更高周期趋势过滤（如 EMA200）与结构确认。
+- MACD 背离：价格创新高/新低而 MACD 不跟随，提示动能减弱，常用于提前观察趋势变化与离场强弱，不能单独作为开仓依据。
+- 真假突破：连续小阳/小阴逐步推进通常比单根大阳线更能说明突破真实性，仍需收盘确认，避免盘中重绘误判。
+
+## 免责声明
+本工具仅供技术分析学习与观察，不构成投资建议，不喊单、不承诺任何收益。加密货币波动极大，请独立判断、自担风险。
